@@ -1,0 +1,7 @@
+users:
+  - username: rajendra
+    roles: [AmazonEC2ReadOnlyAccess]
+  - username: aditya
+    roles: [AmazonS3ReadOnlyAccess]
+  - username: tharun
+    roles: [AmazonVPCReadOnlyAccess, AmazonEC2ReadOnlyAccess]
